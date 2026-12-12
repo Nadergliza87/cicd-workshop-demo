@@ -1,0 +1,14 @@
+{
+  "name": "workshop-app",
+  "version": "1.0.0",
+  "description": "Demo app for the CI/CD workshop: from code to deployment",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
