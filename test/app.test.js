@@ -34,4 +34,8 @@ test('unknown route returns 404', async () => {
 });
 
 // TODO (Lab 1): add a test for the Acceptance Criteria of your story.
-
+test('US-1 greets by name', async () => {
+  const res = await fetch(`${base}/api/greet?name=Sara`);
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), { greeting: 'Hello, Sara!' });
+});
