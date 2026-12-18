@@ -1,0 +1,18 @@
+{
+  // Codespaces setup for the workshop demo: opens with Node 22 and starts the
+  // app automatically, so the live link is ready without typing any command.
+  "name": "CI/CD workshop demo",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "workshop-app",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  // Runs each time you open the Codespace. The app has no dependencies,
+  // so there is nothing to install first.
+  "postAttachCommand": "npm start"
+}
