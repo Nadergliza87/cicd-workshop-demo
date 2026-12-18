@@ -33,5 +33,36 @@ test('unknown route returns 404', async () => {
   assert.equal(res.status, 404);
 });
 
-// TODO (Lab 1): add a test for the Acceptance Criteria of your story.
+// =======================================================================
+// US-1: As a user, I want a greeting with my name
+// =======================================================================
+test('US-1: greet by name', async () => {
+  const res = await fetch(`${base}/api/greet?name=Sara`);
+  assert.deepEqual(await res.json(),
+    { greeting: 'Hello, Sara!' });
+});
+
+test('US-1: greet without a name', async () => {
+  const res = await fetch(`${base}/api/greet`);
+  assert.deepEqual(await res.json(),
+    { greeting: 'Hello, friend!' });
+});
+
+// =======================================================================
+// US-2: As an operator, I want to know which version is running
+// =======================================================================
+test('US-2: version', async () => {
+  const res = await fetch(`${base}/api/version`);
+  const body = await res.json();
+  assert.ok(body.version && body.environment);
+});
+
+// =======================================================================
+// US-3: As an Arabic user, I want the greeting in Arabic
+// =======================================================================
+test('US-3: Arabic greeting', async () => {
+  const res = await fetch(`${base}/api/greet?name=Sara&lang=ar`);
+  assert.deepEqual(await res.json(),
+    { greeting: 'مرحباً، Sara!' });
+});
 
