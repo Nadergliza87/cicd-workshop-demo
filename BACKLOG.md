@@ -7,7 +7,7 @@ Ordered by the Product Owner. The audience picks the story in Sprint Planning (l
 As a user, I want a greeting with my name, so the app feels personal.
 
 **Acceptance Criteria**
-- `GET /api/greet?name=Sara` returns status 200 and `{ "greeting": "Hello, Sara!" }`
+- `GET /api/greet?name=Enaro` returns status 200 and `{ "greeting": "Hello, Enaro!" }`
 - `GET /api/greet` (no name) returns `{ "greeting": "Hello, friend!" }`
 
 ## US-2: Know which version is running
@@ -24,7 +24,7 @@ As an Arabic-speaking user, I want the greeting in Arabic.
 Do this after US-1.
 
 **Acceptance Criteria**
-- `GET /api/greet?name=Sara&lang=ar` returns `{ "greeting": "مرحباً، Sara!" }`
+- `GET /api/greet?name=Enaro&lang=ar` returns `{ "greeting": "مرحباً، Enaro!" }`
 - Without `lang`, the English greeting from US-1 is unchanged
 
 ## Definition of Done

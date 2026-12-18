@@ -66,5 +66,5 @@ jobs:
         env:
           # The log prints the answer of each path, so the Sprint Review can
           # see which user stories are implemented (a missing one answers 404).
-          SMOKE_PATHS: "/ /api/greet?name=Sara /api/greet?name=Sara&lang=ar /api/version"
+          SMOKE_PATHS: "/ /api/greet?name=Enaro /api/greet?name=Enaro&lang=ar /api/version"
         run: bash ./scripts/deploy.sh "ghcr.io/${GITHUB_REPOSITORY,,}:${{ needs.build-and-push.outputs.image_tag }}" qa

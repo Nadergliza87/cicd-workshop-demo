@@ -37,9 +37,9 @@ test('unknown route returns 404', async () => {
 // US-1: As a user, I want a greeting with my name
 // =======================================================================
 test('US-1: greet by name', async () => {
-  const res = await fetch(`${base}/api/greet?name=Sara`);
+  const res = await fetch(`${base}/api/greet?name=Enaro`);
   assert.deepEqual(await res.json(),
-    { greeting: 'Hello, Sara!' });
+    { greeting: 'Hello, Enaro!' });
 });
 
 test('US-1: greet without a name', async () => {
@@ -61,8 +61,8 @@ test('US-2: version', async () => {
 // US-3: As an Arabic user, I want the greeting in Arabic
 // =======================================================================
 test('US-3: Arabic greeting', async () => {
-  const res = await fetch(`${base}/api/greet?name=Sara&lang=ar`);
+  const res = await fetch(`${base}/api/greet?name=Enaro&lang=ar`);
   assert.deepEqual(await res.json(),
-    { greeting: 'مرحباً، Sara!' });
+    { greeting: 'مرحباً، Enaro!' });
 });
 

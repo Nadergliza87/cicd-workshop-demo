@@ -26,7 +26,7 @@ function createServer() {
 
     // =====================================================================
     // US-1: As a user, I want a greeting with my name
-    //   GET /api/greet?name=Sara  ->  { "greeting": "Hello, Sara!" }
+    //   GET /api/greet?name=Enaro  ->  { "greeting": "Hello, Enaro!" }
     //   GET /api/greet            ->  { "greeting": "Hello, friend!" }
     // (US-3 below adds ?lang=ar to this same path)
     // =====================================================================
@@ -35,7 +35,7 @@ function createServer() {
 
       // ===================================================================
       // US-3: As an Arabic user, I want the greeting in Arabic
-      //   GET /api/greet?name=Sara&lang=ar  ->  { "greeting": "مرحباً، Sara!" }
+      //   GET /api/greet?name=Enaro&lang=ar  ->  { "greeting": "مرحباً، Enaro!" }
       // ===================================================================
       if (url.searchParams.get('lang') === 'ar') {
         const who = name || 'صديقي';

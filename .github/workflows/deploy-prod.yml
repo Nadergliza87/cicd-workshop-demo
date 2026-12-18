@@ -39,5 +39,5 @@ jobs:
         env:
           # Environment secret: exists only for the 'production' environment.
           DEPLOY_API_KEY: ${{ secrets.DEPLOY_API_KEY }}
-          SMOKE_PATHS: "/ /api/greet?name=Sara /api/version"
+          SMOKE_PATHS: "/ /api/greet?name=Enaro /api/version"
         run: bash ./scripts/deploy.sh "ghcr.io/${GITHUB_REPOSITORY,,}:${{ inputs.image_tag }}" production
