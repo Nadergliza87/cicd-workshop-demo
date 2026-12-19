@@ -45,7 +45,7 @@ function createServer() {
       
       
       const who = name || 'friend';
-      return sendJson(res, 200, { greeting: `hi, ${who}!` });
+      return sendJson(res, 200, { greeting: `Hello, ${who}!` });
     }
     // ----- end of US-1 -----
 
